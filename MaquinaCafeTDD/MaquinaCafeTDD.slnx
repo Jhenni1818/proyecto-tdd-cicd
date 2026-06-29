@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MaquinaCafe.Console/MaquinaCafe.Console.csproj" />
+  <Project Path="MaquinaCafe.Tests/MaquinaCafe.Tests.csproj" />
+  <Project Path="MaquinaCafe/MaquinaCafe.csproj" />
+</Solution>
